@@ -1,0 +1,14 @@
+C:\Users\Abdullah\source\repos\My Sample Project\My Sample Project\bin\Debug\net8.0\My Sample Project.exe
+C:\Users\Abdullah\source\repos\My Sample Project\My Sample Project\bin\Debug\net8.0\My Sample Project.deps.json
+C:\Users\Abdullah\source\repos\My Sample Project\My Sample Project\bin\Debug\net8.0\My Sample Project.runtimeconfig.json
+C:\Users\Abdullah\source\repos\My Sample Project\My Sample Project\bin\Debug\net8.0\My Sample Project.dll
+C:\Users\Abdullah\source\repos\My Sample Project\My Sample Project\bin\Debug\net8.0\My Sample Project.pdb
+C:\Users\Abdullah\source\repos\My Sample Project\My Sample Project\obj\Debug\net8.0\My Sample Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abdullah\source\repos\My Sample Project\My Sample Project\obj\Debug\net8.0\My Sample Project.AssemblyInfoInputs.cache
+C:\Users\Abdullah\source\repos\My Sample Project\My Sample Project\obj\Debug\net8.0\My Sample Project.AssemblyInfo.cs
+C:\Users\Abdullah\source\repos\My Sample Project\My Sample Project\obj\Debug\net8.0\My Sample Project.csproj.CoreCompileInputs.cache
+C:\Users\Abdullah\source\repos\My Sample Project\My Sample Project\obj\Debug\net8.0\My Sample Project.dll
+C:\Users\Abdullah\source\repos\My Sample Project\My Sample Project\obj\Debug\net8.0\refint\My Sample Project.dll
+C:\Users\Abdullah\source\repos\My Sample Project\My Sample Project\obj\Debug\net8.0\My Sample Project.pdb
+C:\Users\Abdullah\source\repos\My Sample Project\My Sample Project\obj\Debug\net8.0\My Sample Project.genruntimeconfig.cache
+C:\Users\Abdullah\source\repos\My Sample Project\My Sample Project\obj\Debug\net8.0\ref\My Sample Project.dll
